@@ -47,7 +47,7 @@ public class SupabasePetRepository implements PetRepository {
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create("%s/rest/v1/pet".formatted(apiURL)))
                 .POST(HttpRequest.BodyPublishers.ofString(
-                    payload
+                        payload
                 ))
                 .headers("Authorization", "Bearer %s".formatted(apiKey),
                         "apikey", apiKey,
